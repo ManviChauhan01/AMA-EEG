@@ -339,8 +339,3 @@ default SEED loader. For an additional preprocessing reference, see
 - Private security or sensitive-data reports: [`SECURITY.md`](SECURITY.md)
 - Code license: [`LICENSE`](LICENSE) (MIT)
 - Dataset and derived-file terms: [`DATA.md`](DATA.md)
-
-## Contact
-
-For questions about the paper or this repository, contact Jianjie Zhou at
-[SUAT25060448@stu.suat-sz.edu.cn](mailto:SUAT25060448@stu.suat-sz.edu.cn).
